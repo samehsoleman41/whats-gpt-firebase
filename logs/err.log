@@ -1,0 +1,329 @@
+C:\Users\sameh\Desktop\whats-gpt-firebase\node_modules\whatsapp-web.js\node_modules\puppeteer-core\lib\cjs\puppeteer\node\BrowserRunner.js:299
+            reject(new Error([
+                   ^
+
+Error: Failed to launch the browser process!
+
+
+TROUBLESHOOTING: https://github.com/puppeteer/puppeteer/blob/main/docs/troubleshooting.md
+
+    at onClose (C:\Users\sameh\Desktop\whats-gpt-firebase\node_modules\whatsapp-web.js\node_modules\puppeteer-core\lib\cjs\puppeteer\node\BrowserRunner.js:299:20)
+    at ChildProcess.<anonymous> (C:\Users\sameh\Desktop\whats-gpt-firebase\node_modules\whatsapp-web.js\node_modules\puppeteer-core\lib\cjs\puppeteer\node\BrowserRunner.js:290:24)
+    at ChildProcess.emit (node:events:530:35)
+    at ChildProcess._handle.onexit (node:internal/child_process:293:12)
+
+Node.js v22.18.0
+node:_http_outgoing:700
+    throw new ERR_HTTP_HEADERS_SENT('set');
+    ^
+
+Error [ERR_HTTP_HEADERS_SENT]: Cannot set headers after they are sent to the client
+    at ServerResponse.setHeader (node:_http_outgoing:700:11)
+    at ServerResponse.header (C:\Users\sameh\Desktop\whats-gpt-firebase\node_modules\express\lib\response.js:794:10)
+    at ServerResponse.send (C:\Users\sameh\Desktop\whats-gpt-firebase\node_modules\express\lib\response.js:174:12)
+    at file:///C:/Users/sameh/Desktop/whats-gpt-firebase/index.js:88:11
+    at C:\Users\sameh\Desktop\whats-gpt-firebase\node_modules\qrcode\lib\renderer\png.js:29:5
+    at exports.PNG.<anonymous> (C:\Users\sameh\Desktop\whats-gpt-firebase\node_modules\qrcode\lib\renderer\png.js:49:5)
+    at exports.PNG.emit (node:events:518:28)
+    at module.exports.emit (node:events:518:28)
+    at module.exports.<anonymous> (C:\Users\sameh\Desktop\whats-gpt-firebase\node_modules\pngjs\lib\packer-async.js:45:12)
+    at Deflate.emit (node:events:518:28)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:90:21) {
+  code: 'ERR_HTTP_HEADERS_SENT'
+}
+
+Node.js v22.18.0
+Handler error: 429 429 Rate limit reached for gpt-4o-mini in organization org-a7Fm5sPEGwNZDH9XKMXyqidj on requests per min (RPM): Limit 3, Used 3, Requested 1. Please try again in 20s. Visit https://platform.openai.com/account/rate-limits to learn more. You can increase your rate limit by adding a payment method to your account at https://platform.openai.com/account/billing. 
+Handler error: 429 429 Rate limit reached for gpt-4o-mini in organization org-a7Fm5sPEGwNZDH9XKMXyqidj on requests per min (RPM): Limit 3, Used 3, Requested 1. Please try again in 20s. Visit https://platform.openai.com/account/rate-limits to learn more. You can increase your rate limit by adding a payment method to your account at https://platform.openai.com/account/billing. 
+Handler error: 429 429 Rate limit reached for gpt-4o-mini in organization org-a7Fm5sPEGwNZDH9XKMXyqidj on requests per min (RPM): Limit 3, Used 3, Requested 1. Please try again in 20s. Visit https://platform.openai.com/account/rate-limits to learn more. You can increase your rate limit by adding a payment method to your account at https://platform.openai.com/account/billing. 
+Handler error: 429 429 Rate limit reached for gpt-4o-mini in organization org-a7Fm5sPEGwNZDH9XKMXyqidj on requests per min (RPM): Limit 3, Used 3, Requested 1. Please try again in 20s. Visit https://platform.openai.com/account/rate-limits to learn more. You can increase your rate limit by adding a payment method to your account at https://platform.openai.com/account/billing. 
+Handler error: 429 429 Rate limit reached for gpt-4o-mini in organization org-a7Fm5sPEGwNZDH9XKMXyqidj on tokens per min (TPM): Limit 100000, Used 97785, Requested 2528. Please try again in 2h15m12.96s. Visit https://platform.openai.com/account/rate-limits to learn more. You can increase your rate limit by adding a payment method to your account at https://platform.openai.com/account/billing. 
+C:\Users\sameh\Desktop\whats-gpt-firebase\node_modules\whatsapp-web.js\node_modules\puppeteer-core\lib\cjs\puppeteer\node\BrowserRunner.js:299
+            reject(new Error([
+                   ^
+
+Error: Failed to launch the browser process!
+
+
+TROUBLESHOOTING: https://github.com/puppeteer/puppeteer/blob/main/docs/troubleshooting.md
+
+    at onClose (C:\Users\sameh\Desktop\whats-gpt-firebase\node_modules\whatsapp-web.js\node_modules\puppeteer-core\lib\cjs\puppeteer\node\BrowserRunner.js:299:20)
+    at ChildProcess.<anonymous> (C:\Users\sameh\Desktop\whats-gpt-firebase\node_modules\whatsapp-web.js\node_modules\puppeteer-core\lib\cjs\puppeteer\node\BrowserRunner.js:290:24)
+    at ChildProcess.emit (node:events:530:35)
+    at ChildProcess._handle.onexit (node:internal/child_process:293:12)
+
+Node.js v22.18.0
+Handler error: 429 429 Rate limit reached for gpt-4o-mini in organization org-a7Fm5sPEGwNZDH9XKMXyqidj on tokens per min (TPM): Limit 100000, Used 99834, Requested 983. Please try again in 5h52m56.64s. Visit https://platform.openai.com/account/rate-limits to learn more. You can increase your rate limit by adding a payment method to your account at https://platform.openai.com/account/billing. 
+C:\Users\sameh\Desktop\whats-gpt-firebase\node_modules\whatsapp-web.js\node_modules\puppeteer-core\lib\cjs\puppeteer\node\BrowserRunner.js:299
+            reject(new Error([
+                   ^
+
+Error: Failed to launch the browser process!
+
+
+TROUBLESHOOTING: https://github.com/puppeteer/puppeteer/blob/main/docs/troubleshooting.md
+
+    at onClose (C:\Users\sameh\Desktop\whats-gpt-firebase\node_modules\whatsapp-web.js\node_modules\puppeteer-core\lib\cjs\puppeteer\node\BrowserRunner.js:299:20)
+    at ChildProcess.<anonymous> (C:\Users\sameh\Desktop\whats-gpt-firebase\node_modules\whatsapp-web.js\node_modules\puppeteer-core\lib\cjs\puppeteer\node\BrowserRunner.js:290:24)
+    at ChildProcess.emit (node:events:530:35)
+    at ChildProcess._handle.onexit (node:internal/child_process:293:12)
+
+Node.js v22.18.0
+C:\Users\sameh\Desktop\whats-gpt-firebase\node_modules\whatsapp-web.js\node_modules\puppeteer-core\lib\cjs\puppeteer\node\BrowserRunner.js:299
+            reject(new Error([
+                   ^
+
+Error: Failed to launch the browser process!
+
+
+TROUBLESHOOTING: https://github.com/puppeteer/puppeteer/blob/main/docs/troubleshooting.md
+
+    at onClose (C:\Users\sameh\Desktop\whats-gpt-firebase\node_modules\whatsapp-web.js\node_modules\puppeteer-core\lib\cjs\puppeteer\node\BrowserRunner.js:299:20)
+    at ChildProcess.<anonymous> (C:\Users\sameh\Desktop\whats-gpt-firebase\node_modules\whatsapp-web.js\node_modules\puppeteer-core\lib\cjs\puppeteer\node\BrowserRunner.js:290:24)
+    at ChildProcess.emit (node:events:530:35)
+    at ChildProcess._handle.onexit (node:internal/child_process:293:12)
+
+Node.js v22.18.0
+Handler error: 429 429 Rate limit reached for gpt-4o-mini in organization org-a7Fm5sPEGwNZDH9XKMXyqidj on tokens per min (TPM): Limit 100000, Used 99831, Requested 982. Please try again in 5h51m12.96s. Visit https://platform.openai.com/account/rate-limits to learn more. You can increase your rate limit by adding a payment method to your account at https://platform.openai.com/account/billing. 
+Handler error: 429 429 Rate limit reached for gpt-4o-mini in organization org-a7Fm5sPEGwNZDH9XKMXyqidj on requests per min (RPM): Limit 3, Used 3, Requested 1. Please try again in 20s. Visit https://platform.openai.com/account/rate-limits to learn more. You can increase your rate limit by adding a payment method to your account at https://platform.openai.com/account/billing. 
+Handler error: 429 429 Rate limit reached for gpt-4o-mini in organization org-a7Fm5sPEGwNZDH9XKMXyqidj on tokens per min (TPM): Limit 100000, Used 99175, Requested 1071. Please try again in 1h46m16.32s. Visit https://platform.openai.com/account/rate-limits to learn more. You can increase your rate limit by adding a payment method to your account at https://platform.openai.com/account/billing. 
+Handler error: 429 429 Rate limit reached for gpt-4o-mini in organization org-a7Fm5sPEGwNZDH9XKMXyqidj on requests per min (RPM): Limit 3, Used 3, Requested 1. Please try again in 20s. Visit https://platform.openai.com/account/rate-limits to learn more. You can increase your rate limit by adding a payment method to your account at https://platform.openai.com/account/billing. 
+Handler error: 429 429 Rate limit reached for gpt-4o-mini in organization org-a7Fm5sPEGwNZDH9XKMXyqidj on requests per min (RPM): Limit 3, Used 3, Requested 1. Please try again in 20s. Visit https://platform.openai.com/account/rate-limits to learn more. You can increase your rate limit by adding a payment method to your account at https://platform.openai.com/account/billing. 
+Handler error: 429 429 Rate limit reached for gpt-4o-mini in organization org-a7Fm5sPEGwNZDH9XKMXyqidj on requests per min (RPM): Limit 3, Used 3, Requested 1. Please try again in 20s. Visit https://platform.openai.com/account/rate-limits to learn more. You can increase your rate limit by adding a payment method to your account at https://platform.openai.com/account/billing. 
+Handler error: 429 429 Rate limit reached for gpt-4o-mini in organization org-a7Fm5sPEGwNZDH9XKMXyqidj on requests per min (RPM): Limit 3, Used 3, Requested 1. Please try again in 20s. Visit https://platform.openai.com/account/rate-limits to learn more. You can increase your rate limit by adding a payment method to your account at https://platform.openai.com/account/billing. 
+Handler error: 429 429 Rate limit reached for gpt-4o-mini in organization org-a7Fm5sPEGwNZDH9XKMXyqidj on tokens per min (TPM): Limit 100000, Used 100000, Requested 1101. Please try again in 7h55m37.92s. Visit https://platform.openai.com/account/rate-limits to learn more. You can increase your rate limit by adding a payment method to your account at https://platform.openai.com/account/billing. 
+C:\Users\sameh\Desktop\whats-gpt-firebase\node_modules\whatsapp-web.js\node_modules\puppeteer-core\lib\cjs\puppeteer\node\BrowserRunner.js:299
+            reject(new Error([
+                   ^
+
+Error: Failed to launch the browser process!
+
+
+TROUBLESHOOTING: https://github.com/puppeteer/puppeteer/blob/main/docs/troubleshooting.md
+
+    at onClose (C:\Users\sameh\Desktop\whats-gpt-firebase\node_modules\whatsapp-web.js\node_modules\puppeteer-core\lib\cjs\puppeteer\node\BrowserRunner.js:299:20)
+    at ChildProcess.<anonymous> (C:\Users\sameh\Desktop\whats-gpt-firebase\node_modules\whatsapp-web.js\node_modules\puppeteer-core\lib\cjs\puppeteer\node\BrowserRunner.js:290:24)
+    at ChildProcess.emit (node:events:530:35)
+    at ChildProcess._handle.onexit (node:internal/child_process:293:12)
+
+Node.js v22.18.0
+Handler error: 429 429 Rate limit reached for gpt-4o-mini in organization org-a7Fm5sPEGwNZDH9XKMXyqidj on tokens per min (TPM): Limit 100000, Used 100000, Requested 992. Please try again in 7h8m32.64s. Visit https://platform.openai.com/account/rate-limits to learn more. You can increase your rate limit by adding a payment method to your account at https://platform.openai.com/account/billing. 
+Handler error: 429 429 Rate limit reached for gpt-4o-mini in organization org-a7Fm5sPEGwNZDH9XKMXyqidj on requests per min (RPM): Limit 3, Used 3, Requested 1. Please try again in 20s. Visit https://platform.openai.com/account/rate-limits to learn more. You can increase your rate limit by adding a payment method to your account at https://platform.openai.com/account/billing. 
+Handler error: 429 429 Rate limit reached for gpt-4o-mini in organization org-a7Fm5sPEGwNZDH9XKMXyqidj on requests per min (RPM): Limit 3, Used 3, Requested 1. Please try again in 20s. Visit https://platform.openai.com/account/rate-limits to learn more. You can increase your rate limit by adding a payment method to your account at https://platform.openai.com/account/billing. 
+Handler error: 429 429 Rate limit reached for gpt-4o-mini in organization org-a7Fm5sPEGwNZDH9XKMXyqidj on tokens per min (TPM): Limit 100000, Used 100000, Requested 1012. Please try again in 7h17m11.04s. Visit https://platform.openai.com/account/rate-limits to learn more. You can increase your rate limit by adding a payment method to your account at https://platform.openai.com/account/billing. 
+C:\Users\sameh\Desktop\whats-gpt-firebase\node_modules\whatsapp-web.js\node_modules\puppeteer-core\lib\cjs\puppeteer\node\BrowserRunner.js:299
+            reject(new Error([
+                   ^
+
+Error: Failed to launch the browser process!
+
+
+TROUBLESHOOTING: https://github.com/puppeteer/puppeteer/blob/main/docs/troubleshooting.md
+
+    at onClose (C:\Users\sameh\Desktop\whats-gpt-firebase\node_modules\whatsapp-web.js\node_modules\puppeteer-core\lib\cjs\puppeteer\node\BrowserRunner.js:299:20)
+    at ChildProcess.<anonymous> (C:\Users\sameh\Desktop\whats-gpt-firebase\node_modules\whatsapp-web.js\node_modules\puppeteer-core\lib\cjs\puppeteer\node\BrowserRunner.js:290:24)
+    at ChildProcess.emit (node:events:530:35)
+    at ChildProcess._handle.onexit (node:internal/child_process:293:12)
+
+Node.js v22.18.0
+Handler error: 429 429 Rate limit reached for gpt-4o-mini in organization org-a7Fm5sPEGwNZDH9XKMXyqidj on tokens per min (TPM): Limit 100000, Used 100000, Requested 989. Please try again in 7h7m14.88s. Visit https://platform.openai.com/account/rate-limits to learn more. You can increase your rate limit by adding a payment method to your account at https://platform.openai.com/account/billing. 
+Handler error: 429 429 Rate limit reached for gpt-4o-mini in organization org-a7Fm5sPEGwNZDH9XKMXyqidj on tokens per min (TPM): Limit 100000, Used 100000, Requested 998. Please try again in 7h11m8.16s. Visit https://platform.openai.com/account/rate-limits to learn more. You can increase your rate limit by adding a payment method to your account at https://platform.openai.com/account/billing. 
+Handler error: 429 429 Rate limit reached for gpt-4o-mini in organization org-a7Fm5sPEGwNZDH9XKMXyqidj on requests per min (RPM): Limit 3, Used 3, Requested 1. Please try again in 20s. Visit https://platform.openai.com/account/rate-limits to learn more. You can increase your rate limit by adding a payment method to your account at https://platform.openai.com/account/billing. 
+Handler error: 429 429 Rate limit reached for gpt-4o-mini in organization org-a7Fm5sPEGwNZDH9XKMXyqidj on tokens per min (TPM): Limit 100000, Used 100000, Requested 1013. Please try again in 7h17m36.96s. Visit https://platform.openai.com/account/rate-limits to learn more. You can increase your rate limit by adding a payment method to your account at https://platform.openai.com/account/billing. 
+Handler error: 429 429 Rate limit reached for gpt-4o-mini in organization org-a7Fm5sPEGwNZDH9XKMXyqidj on tokens per min (TPM): Limit 100000, Used 100000, Requested 1021. Please try again in 7h21m4.32s. Visit https://platform.openai.com/account/rate-limits to learn more. You can increase your rate limit by adding a payment method to your account at https://platform.openai.com/account/billing. 
+Handler error: 429 429 Rate limit reached for gpt-4o-mini in organization org-a7Fm5sPEGwNZDH9XKMXyqidj on requests per min (RPM): Limit 3, Used 3, Requested 1. Please try again in 20s. Visit https://platform.openai.com/account/rate-limits to learn more. You can increase your rate limit by adding a payment method to your account at https://platform.openai.com/account/billing. 
+Handler error: 429 429 Rate limit reached for gpt-4o-mini in organization org-a7Fm5sPEGwNZDH9XKMXyqidj on tokens per min (TPM): Limit 100000, Used 100000, Requested 1034. Please try again in 7h26m41.28s. Visit https://platform.openai.com/account/rate-limits to learn more. You can increase your rate limit by adding a payment method to your account at https://platform.openai.com/account/billing. 
+C:\Users\sameh\Desktop\whats-gpt-firebase\node_modules\whatsapp-web.js\node_modules\puppeteer-core\lib\cjs\puppeteer\node\BrowserRunner.js:299
+            reject(new Error([
+                   ^
+
+Error: Failed to launch the browser process!
+
+
+TROUBLESHOOTING: https://github.com/puppeteer/puppeteer/blob/main/docs/troubleshooting.md
+
+    at onClose (C:\Users\sameh\Desktop\whats-gpt-firebase\node_modules\whatsapp-web.js\node_modules\puppeteer-core\lib\cjs\puppeteer\node\BrowserRunner.js:299:20)
+    at ChildProcess.<anonymous> (C:\Users\sameh\Desktop\whats-gpt-firebase\node_modules\whatsapp-web.js\node_modules\puppeteer-core\lib\cjs\puppeteer\node\BrowserRunner.js:290:24)
+    at ChildProcess.emit (node:events:530:35)
+    at ChildProcess._handle.onexit (node:internal/child_process:293:12)
+
+Node.js v22.18.0
+C:\Users\sameh\Desktop\whats-gpt-firebase\node_modules\whatsapp-web.js\node_modules\puppeteer-core\lib\cjs\puppeteer\node\BrowserRunner.js:299
+            reject(new Error([
+                   ^
+
+Error: Failed to launch the browser process!
+
+
+TROUBLESHOOTING: https://github.com/puppeteer/puppeteer/blob/main/docs/troubleshooting.md
+
+    at onClose (C:\Users\sameh\Desktop\whats-gpt-firebase\node_modules\whatsapp-web.js\node_modules\puppeteer-core\lib\cjs\puppeteer\node\BrowserRunner.js:299:20)
+    at ChildProcess.<anonymous> (C:\Users\sameh\Desktop\whats-gpt-firebase\node_modules\whatsapp-web.js\node_modules\puppeteer-core\lib\cjs\puppeteer\node\BrowserRunner.js:290:24)
+    at ChildProcess.emit (node:events:530:35)
+    at ChildProcess._handle.onexit (node:internal/child_process:293:12)
+
+Node.js v22.18.0
+C:\Users\sameh\Desktop\whats-gpt-firebase\node_modules\whatsapp-web.js\node_modules\puppeteer-core\lib\cjs\puppeteer\node\BrowserRunner.js:299
+            reject(new Error([
+                   ^
+
+Error: Failed to launch the browser process!
+
+
+TROUBLESHOOTING: https://github.com/puppeteer/puppeteer/blob/main/docs/troubleshooting.md
+
+    at onClose (C:\Users\sameh\Desktop\whats-gpt-firebase\node_modules\whatsapp-web.js\node_modules\puppeteer-core\lib\cjs\puppeteer\node\BrowserRunner.js:299:20)
+    at ChildProcess.<anonymous> (C:\Users\sameh\Desktop\whats-gpt-firebase\node_modules\whatsapp-web.js\node_modules\puppeteer-core\lib\cjs\puppeteer\node\BrowserRunner.js:290:24)
+    at ChildProcess.emit (node:events:530:35)
+    at ChildProcess._handle.onexit (node:internal/child_process:293:12)
+
+Node.js v22.18.0
+Handler error: 429 429 Rate limit reached for gpt-4o-mini in organization org-a7Fm5sPEGwNZDH9XKMXyqidj on tokens per min (TPM): Limit 100000, Used 100000, Requested 982. Please try again in 7h4m13.44s. Visit https://platform.openai.com/account/rate-limits to learn more. You can increase your rate limit by adding a payment method to your account at https://platform.openai.com/account/billing. 
+C:\Users\sameh\Desktop\whats-gpt-firebase\node_modules\whatsapp-web.js\node_modules\puppeteer-core\lib\cjs\puppeteer\node\BrowserRunner.js:299
+            reject(new Error([
+                   ^
+
+Error: Failed to launch the browser process!
+
+
+TROUBLESHOOTING: https://github.com/puppeteer/puppeteer/blob/main/docs/troubleshooting.md
+
+    at onClose (C:\Users\sameh\Desktop\whats-gpt-firebase\node_modules\whatsapp-web.js\node_modules\puppeteer-core\lib\cjs\puppeteer\node\BrowserRunner.js:299:20)
+    at ChildProcess.<anonymous> (C:\Users\sameh\Desktop\whats-gpt-firebase\node_modules\whatsapp-web.js\node_modules\puppeteer-core\lib\cjs\puppeteer\node\BrowserRunner.js:290:24)
+    at ChildProcess.emit (node:events:530:35)
+    at ChildProcess._handle.onexit (node:internal/child_process:293:12)
+
+Node.js v22.18.0
+Handler error: 429 429 Rate limit reached for gpt-4o-mini in organization org-a7Fm5sPEGwNZDH9XKMXyqidj on tokens per min (TPM): Limit 100000, Used 100000, Requested 986. Please try again in 7h5m57.12s. Visit https://platform.openai.com/account/rate-limits to learn more. You can increase your rate limit by adding a payment method to your account at https://platform.openai.com/account/billing. 
+Handler error:  All providers failed 
+Handler error:  All providers failed 
+C:\Users\sameh\Desktop\whats-gpt-firebase\node_modules\whatsapp-web.js\node_modules\puppeteer-core\lib\cjs\puppeteer\node\BrowserRunner.js:299
+            reject(new Error([
+                   ^
+
+Error: Failed to launch the browser process!
+
+
+TROUBLESHOOTING: https://github.com/puppeteer/puppeteer/blob/main/docs/troubleshooting.md
+
+    at onClose (C:\Users\sameh\Desktop\whats-gpt-firebase\node_modules\whatsapp-web.js\node_modules\puppeteer-core\lib\cjs\puppeteer\node\BrowserRunner.js:299:20)
+    at ChildProcess.<anonymous> (C:\Users\sameh\Desktop\whats-gpt-firebase\node_modules\whatsapp-web.js\node_modules\puppeteer-core\lib\cjs\puppeteer\node\BrowserRunner.js:290:24)
+    at ChildProcess.emit (node:events:530:35)
+    at ChildProcess._handle.onexit (node:internal/child_process:293:12)
+
+Node.js v22.18.0
+Handler error:  All providers failed 
+Handler error:  All providers failed 
+C:\Users\sameh\Desktop\whats-gpt-firebase\node_modules\whatsapp-web.js\node_modules\puppeteer-core\lib\cjs\puppeteer\node\BrowserRunner.js:299
+            reject(new Error([
+                   ^
+
+Error: Failed to launch the browser process!
+
+
+TROUBLESHOOTING: https://github.com/puppeteer/puppeteer/blob/main/docs/troubleshooting.md
+
+    at onClose (C:\Users\sameh\Desktop\whats-gpt-firebase\node_modules\whatsapp-web.js\node_modules\puppeteer-core\lib\cjs\puppeteer\node\BrowserRunner.js:299:20)
+    at ChildProcess.<anonymous> (C:\Users\sameh\Desktop\whats-gpt-firebase\node_modules\whatsapp-web.js\node_modules\puppeteer-core\lib\cjs\puppeteer\node\BrowserRunner.js:290:24)
+    at ChildProcess.emit (node:events:530:35)
+    at ChildProcess._handle.onexit (node:internal/child_process:293:12)
+
+Node.js v22.18.0
+Handler error:  All providers failed 
+C:\Users\sameh\Desktop\whats-gpt-firebase\node_modules\whatsapp-web.js\node_modules\puppeteer-core\lib\cjs\puppeteer\node\BrowserRunner.js:299
+            reject(new Error([
+                   ^
+
+Error: Failed to launch the browser process!
+
+
+TROUBLESHOOTING: https://github.com/puppeteer/puppeteer/blob/main/docs/troubleshooting.md
+
+    at onClose (C:\Users\sameh\Desktop\whats-gpt-firebase\node_modules\whatsapp-web.js\node_modules\puppeteer-core\lib\cjs\puppeteer\node\BrowserRunner.js:299:20)
+    at ChildProcess.<anonymous> (C:\Users\sameh\Desktop\whats-gpt-firebase\node_modules\whatsapp-web.js\node_modules\puppeteer-core\lib\cjs\puppeteer\node\BrowserRunner.js:290:24)
+    at ChildProcess.emit (node:events:530:35)
+    at ChildProcess._handle.onexit (node:internal/child_process:293:12)
+
+Node.js v22.18.0
+Handler error:  All providers failed 
+Handler error:  All providers failed 
+Handler error:  All providers failed 
+Handler error:  All providers failed 
+C:\Users\sameh\Desktop\whats-gpt-firebase\node_modules\whatsapp-web.js\node_modules\puppeteer-core\lib\cjs\puppeteer\common\Connection.js:329
+                error: new Errors_js_1.ProtocolError(),
+                       ^
+
+ProtocolError: Protocol error (Runtime.callFunctionOn): Execution context was destroyed.
+    at C:\Users\sameh\Desktop\whats-gpt-firebase\node_modules\whatsapp-web.js\node_modules\puppeteer-core\lib\cjs\puppeteer\common\Connection.js:329:24
+    at new Promise (<anonymous>)
+    at CDPSessionImpl.send (C:\Users\sameh\Desktop\whats-gpt-firebase\node_modules\whatsapp-web.js\node_modules\puppeteer-core\lib\cjs\puppeteer\common\Connection.js:325:16)
+    at ExecutionContext._ExecutionContext_evaluate (C:\Users\sameh\Desktop\whats-gpt-firebase\node_modules\whatsapp-web.js\node_modules\puppeteer-core\lib\cjs\puppeteer\common\ExecutionContext.js:211:46)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async ExecutionContext.evaluate (C:\Users\sameh\Desktop\whats-gpt-firebase\node_modules\whatsapp-web.js\node_modules\puppeteer-core\lib\cjs\puppeteer\common\ExecutionContext.js:107:16) {
+  originalMessage: 'Execution context was destroyed.'
+}
+
+Node.js v22.18.0
+Handler error:  All providers failed 
+Handler error:  All providers failed 
+Handler error:  All providers failed 
+Handler error:  All providers failed 
+Handler error:  All providers failed 
+Handler error:  All providers failed 
+Handler error:  All providers failed 
+Handler error:  All providers failed 
+Handler error:  All providers failed 
+Handler error:  All providers failed 
+Handler error:  All providers failed 
+Handler error:  All providers failed 
+Handler error:  All providers failed 
+C:\Users\sameh\Desktop\whats-gpt-firebase\node_modules\whatsapp-web.js\node_modules\puppeteer-core\lib\cjs\puppeteer\node\BrowserRunner.js:299
+            reject(new Error([
+                   ^
+
+Error: Failed to launch the browser process!
+
+
+TROUBLESHOOTING: https://github.com/puppeteer/puppeteer/blob/main/docs/troubleshooting.md
+
+    at onClose (C:\Users\sameh\Desktop\whats-gpt-firebase\node_modules\whatsapp-web.js\node_modules\puppeteer-core\lib\cjs\puppeteer\node\BrowserRunner.js:299:20)
+    at ChildProcess.<anonymous> (C:\Users\sameh\Desktop\whats-gpt-firebase\node_modules\whatsapp-web.js\node_modules\puppeteer-core\lib\cjs\puppeteer\node\BrowserRunner.js:290:24)
+    at ChildProcess.emit (node:events:530:35)
+    at ChildProcess._handle.onexit (node:internal/child_process:293:12)
+
+Node.js v22.18.0
+Handler error:  All providers failed 
+Handler error:  All providers failed 
+C:\Users\sameh\Desktop\whats-gpt-firebase\node_modules\whatsapp-web.js\node_modules\puppeteer-core\lib\cjs\puppeteer\node\BrowserRunner.js:299
+            reject(new Error([
+                   ^
+
+Error: Failed to launch the browser process!
+
+
+TROUBLESHOOTING: https://github.com/puppeteer/puppeteer/blob/main/docs/troubleshooting.md
+
+    at onClose (C:\Users\sameh\Desktop\whats-gpt-firebase\node_modules\whatsapp-web.js\node_modules\puppeteer-core\lib\cjs\puppeteer\node\BrowserRunner.js:299:20)
+    at ChildProcess.<anonymous> (C:\Users\sameh\Desktop\whats-gpt-firebase\node_modules\whatsapp-web.js\node_modules\puppeteer-core\lib\cjs\puppeteer\node\BrowserRunner.js:290:24)
+    at ChildProcess.emit (node:events:530:35)
+    at ChildProcess._handle.onexit (node:internal/child_process:293:12)
+
+Node.js v22.18.0
+C:\Users\sameh\Desktop\whats-gpt-firebase\node_modules\whatsapp-web.js\node_modules\puppeteer-core\lib\cjs\puppeteer\node\BrowserRunner.js:299
+            reject(new Error([
+                   ^
+
+Error: Failed to launch the browser process!
+
+
+TROUBLESHOOTING: https://github.com/puppeteer/puppeteer/blob/main/docs/troubleshooting.md
+
+    at onClose (C:\Users\sameh\Desktop\whats-gpt-firebase\node_modules\whatsapp-web.js\node_modules\puppeteer-core\lib\cjs\puppeteer\node\BrowserRunner.js:299:20)
+    at ChildProcess.<anonymous> (C:\Users\sameh\Desktop\whats-gpt-firebase\node_modules\whatsapp-web.js\node_modules\puppeteer-core\lib\cjs\puppeteer\node\BrowserRunner.js:290:24)
+    at ChildProcess.emit (node:events:530:35)
+    at ChildProcess._handle.onexit (node:internal/child_process:293:12)
+
+Node.js v22.18.0
+Handler error:  All providers failed 
+Handler error:  All providers failed 

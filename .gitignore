@@ -1,0 +1,10 @@
+.env
+node_modules
+.wwebjs_auth
+.wwebjs_cache
+.env
+api.txt
+.env
+api.txt
+node_modules/
+.wwebjs_auth/

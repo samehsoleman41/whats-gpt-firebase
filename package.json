@@ -1,0 +1,22 @@
+{
+  "name": "whats-gpt-firebase",
+  "type": "module",
+  "version": "1.0.0",
+  "description": "This is Simple Node JS app to connect OpenAI GPT with Whatsapp and realtime database",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^16.6.1",
+    "express": "^4.21.2",
+    "firebase": "^9.23.0",
+    "openai": "^4.104.0",
+    "puppeteer": "^24.17.0",
+    "qrcode": "^1.5.4",
+    "qrcode-terminal": "^0.12.0",
+    "whatsapp-web.js": "^1.32.0"
+  }
+}
